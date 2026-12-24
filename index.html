@@ -1,292 +1,321 @@
-<!DOCTYPE html>  
-<html lang="en">  
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Alyasa Pradipta Haikal — IT Support, Web Development with Astro and Next.js, Workflow Automation with n8n, and Mobile Robotics.">
+    <title>Alyasa Pradipta Haikal | Professional CV</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-content">
+            <h1 class="logo">Alyasa Haikal</h1>
+            <nav class="main-nav">
+                <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+                <a href="Certificate.html" class="nav-link"><i class="fas fa-certificate"></i> Certificates</a>
+            </nav>
+        </div>
+    </header>
 
-<head>  
-    <meta charset="UTF-8">  
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">  
-    <title>Alyasa Pradipta Haikal | Professional CV</title>  
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">  
-    <link rel="stylesheet" href="style.css">  
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">  
-</head>  
+    <main class="container-cv">
+        <section class="profile-section">
+            <div class="profile-content">
+                <div class="profile-text">
+                    <p class="greeting"><i class="fas fa-hand-peace"></i> Hello, I'm</p>
+                    <h2 class="name">Alyasa Pradipta Haikal</h2>
+                    <p class="tagline">IT Support | Web Development with Astro &amp; Next.js | Workflow Automation (n8n) | Mobile Robotics</p>
+                    <p class="tagline"><i class="fas fa-location-dot"></i> Jakarta, Indonesia</p>
+                </div>
+                <div class="profile-image">
+                    <img src="ASSET/Foto Profile/ProfilePhoto.webp" alt="Profile photo of Alyasa Pradipta Haikal">
+                </div>
+            </div>
+        </section>
 
-<script>  
-  // Show popup with skill details  
-  function showSkillPopup(title, description) {  
-      const popup = document.getElementById('skill-popup');  
-      document.getElementById('popup-title').textContent = title;  
-      document.getElementById('popup-description').textContent = description;  
-      popup.style.display = 'flex';  
-  }  
+        <section class="section about-section">
+            <h3 class="section-title"><i class="fas fa-user"></i> About Me</h3>
+            <div class="about-content">
+                <p>
+                    I work across IT support, modern web development, workflow automation, and mobile robotics. My experience includes hardware and software troubleshooting in a hospitality environment, frontend development with Astro and Next.js, and building an n8n automation pipeline that connects AI models through REST APIs.
+                </p>
+                <p>
+                    I also bring a competitive robotics background: first place in Mobile Robotics at the Central Jakarta level in 2022 and DKI Jakarta provincial level in 2023, national finalist in 2023, robotics mentor in 2024, and official jury member for the DKI Jakarta provincial competition in 2025.
+                </p>
+                <div class="about-highlights">
+                    <div class="highlight-card">
+                        <i class="fas fa-headset"></i>
+                        <h4>IT Support</h4>
+                        <p>Hardware/software troubleshooting and preventive maintenance</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-code"></i>
+                        <h4>Web &amp; Automation</h4>
+                        <p>Astro, Next.js, CMS integration, n8n, and REST APIs</p>
+                    </div>
+                    <div class="highlight-card">
+                        <i class="fas fa-robot"></i>
+                        <h4>Mobile Robotics</h4>
+                        <p>Competition experience, mentoring, and official judging</p>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-  // Close popup  
-  function closePopup() {  
-      document.getElementById('skill-popup').style.display = 'none';  
-  }  
+        <section class="section">
+            <h3 class="section-title"><i class="fas fa-briefcase"></i> Experience</h3>
+            <div class="experience-container">
+                <div class="job-card">
+                    <div class="job-header">
+                        <h4><i class="fas fa-code"></i> Web Developer Intern | Dibimbing</h4>
+                        <span class="job-date">Nov 2025 - Mar 2026</span>
+                    </div>
+                    <ul class="job-details">
+                        <li>Built frontend work with Astro and Next.js</li>
+                        <li>Integrated content from a CMS into web pages</li>
+                        <li>Collaborated using Git-based workflows</li>
+                    </ul>
+                </div>
 
-  // Close popup if clicked outside content  
-  document.addEventListener('click', (e) => {  
-      const popup = document.getElementById('skill-popup');  
-      if (e.target === popup) {  
-          closePopup();  
-      }  
-  });  
-</script>
+                <div class="job-card">
+                    <div class="job-header">
+                        <h4><i class="fas fa-diagram-project"></i> n8n Automation Developer Intern | DMS</h4>
+                        <span class="job-date">Jul 2025 - Aug 2025</span>
+                    </div>
+                    <ul class="job-details">
+                        <li>Built a CV builder pipeline using n8n workflow automation</li>
+                        <li>Connected Gemini and Mistral models through REST APIs</li>
+                        <li>Handled JSON data flows and workflow error handling</li>
+                    </ul>
+                </div>
 
-<body>  
-    <!-- Header Section -->  
-    <header class="main-header">  
-        <div class="header-content">  
-            <h1 class="logo">Kal's CV</h1>  
-            <nav class="main-nav">  
-                <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Home</a>  
-                <a href="Certificate.html" class="nav-link"><i class="fas fa-certificate"></i> Certificates</a>  
-            </nav>  
-        </div>  
-    </header>  
+                <div class="job-card">
+                    <div class="job-header">
+                        <h4><i class="fas fa-robot"></i> Official Jury Member | LKS Mobile Robotics DKI Jakarta</h4>
+                        <span class="job-date">Jan 2025</span>
+                    </div>
+                    <ul class="job-details">
+                        <li>Served as an official jury member for the DKI Jakarta provincial Mobile Robotics competition</li>
+                    </ul>
+                </div>
 
-    <main class="container-cv">  
-        <!-- Profile Section -->  
-        <section class="profile-section">  
-            <div class="profile-content">  
-                <div class="profile-text">  
-                    <p class="greeting"><i class="fas fa-hand-peace"></i> Hello, I'm</p>  
-                    <h2 class="name">Alyasa Pradipta Haikal</h2>  
-                    <p class="tagline">Undergraduate of Computer Science at Cakrawala | Robotics Mentor | IT Support | Web Developer</p>  
-                </div>  
-                <div class="profile-image">  
-                    <img src="ASSET/Foto Profile/ProfilePhoto.webp" alt="Profile Photo">  
-                </div>  
-            </div>  
-        </section>  
+                <a href="https://smkn39jakarta.sch.id/" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-chalkboard-teacher"></i> Robotics Mentor | SMK Negeri 39 Jakarta</h4>
+                            <span class="job-date">Jul 2024 - Aug 2024</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Mentored students in mobile robotics concepts and hands-on practice</li>
+                        </ul>
+                    </div>
+                </a>
 
-        <!-- About Me Section -->  
-        <section class="section about-section">  
-            <h3 class="section-title"><i class="fas fa-user"></i> About Me</h3>  
-            <div class="about-content">  
-                <p>  
-                  Second-semester Computer Science student at Cakrawala University with foundational knowledge in computer programming development. Currently enhancing skills in C++, Java, HTML, CSS, and LabView, with hands-on experience in academic projects, including the design and development of applications. Passionate about pursuing a career in Web Developer, IT Networking, IT Support, IoT, and robotics.
-                  Award-winning robotics competitor, demonstrating strong teamwork and measurable project outcomes. Additionally, as a robotics mentor at SMKN 39 Jakarta, I bring teaching expertise alongside specialization in web development and IT support, blending technical proficiency with collaborative leadership.
-                </p>  
-                <div class="about-highlights">  
-                    <div class="highlight-card">  
-                        <i class="fas fa-brain"></i>  
-                        <h4>Passionate</h4>  
-                        <p>Always eager to learn the latest technologies in robotics and programming</p>  
-                    </div>  
-                    <div class="highlight-card">  
-                        <i class="fas fa-lightbulb"></i>  
-                        <h4>Creative</h4>  
-                        <p>Capable of providing innovative solutions to complex technical problems</p>  
-                    </div>  
-                    <div class="highlight-card">  
-                        <i class="fas fa-hands-helping"></i>  
-                        <h4>Collaborative</h4>  
-                        <p>Effective in both team and independent work environments</p>  
-                    </div>  
-                </div>  
-            </div>  
-        </section>  
+                <a href="https://waringinhospitality.com/id" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-laptop"></i> IT Support Engineer Intern | Waringin Hospitality Hotel Group</h4>
+                            <span class="job-date">Jan 2023 - May 2023</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Handled hardware and software troubleshooting</li>
+                            <li>Performed preventive maintenance on IT equipment</li>
+                        </ul>
+                    </div>
+                </a>
+            </div>
+        </section>
 
-        <!-- Work Experience Section -->  
-        <section class="section">  
-            <h3 class="section-title"><i class="fas fa-briefcase"></i> Work Experience</h3>  
-            <div class="experience-container">  
-                <a href="https://smkn39jakarta.sch.id/" class="job-card-link" target="_blank">  
-                    <div class="job-card">  
-                        <div class="job-header">  
-                            <h4><i class="fas fa-robot"></i> Robotic Mentor | SMKN 39 Jakarta</h4>  
-                            <span class="job-date">June 2024 - Current</span>  
-                        </div>  
-                        <ul class="job-details">  
-                            <li>Teaching basic concepts and deep understanding of robot algorithms to 8 or more students each week</li>  
-                            <li>Increased student project efficiency by 78% by practicing programming techniques to optimize robot performance</li>  
-                            <li>Organize simulations and hands-on practice sessions, with 95% active participation from participants</li>  
-                        </ul>  
-                    </div>  
-                </a>  
+        <section class="section">
+            <h3 class="section-title"><i class="fas fa-folder-open"></i> Featured Projects</h3>
+            <div class="experience-container">
+                <a href="https://github.com/Its-Kal/Electron_flutter" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-mobile-screen"></i> Electron Flutter</h4>
+                            <span class="job-date">Flutter</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Mobile app for learning electronics and IoT through interactive project modules</li>
+                        </ul>
+                    </div>
+                </a>
 
-                <a href="https://sabikerja.com/" class="job-card-link" target="_blank">  
-                    <div class="job-card">  
-                        <div class="job-header">  
-                            <h4><i class="fas fa-code"></i> Fullstack Developer Intern | SabiKerja</h4>  
-                            <span class="job-date">Feb 2025 - Mar 2025</span>  
-                        </div>  
-                        <ul class="job-details">  
-                            <li>Redesigned the UI to enhance aesthetics and user experience, improving user engagement by 25%</li>  
-                            <li>Developed secure and user-friendly login pages, reducing login errors by 20%</li>  
-                        </ul>  
-                    </div>  
-                </a>  
+                <a href="https://github.com/Its-Kal/Showroom_RAG" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-car"></i> Showroom RAG</h4>
+                            <span class="job-date">React + FastAPI</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Car showroom web app with catalog, admin dashboard, chatbot, and FastAPI backend</li>
+                        </ul>
+                    </div>
+                </a>
 
-                <a href="https://waringinhospitality.com/id" class="job-card-link" target="_blank">  
-                    <div class="job-card">  
-                        <div class="job-header">  
-                            <h4><i class="fas fa-laptop"></i> IT Support Intern | Luminor Hotel</h4>  
-                            <span class="job-date">Jan 2023 - May 2023</span>  
-                        </div>  
-                        <ul class="job-details">  
-                            <li>Maintained and repaired IT equipment, reducing downtime by 35% and extending device lifespan</li>  
-                            <li>Troubleshot computer operation issues, resolving 90% of problems within 6 hours</li>  
-                            <li>Assisted in room maintenance, ensuring 100% operational readiness for daily operations</li>  
-                        </ul>  
-                    </div>  
-                </a>  
-            </div>  
-        </section>  
+                <a href="https://github.com/Its-Kal/SaBi" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-store"></i> SaBi — Safe Bite</h4>
+                            <span class="job-date">Next.js</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Marketplace prototype for affordable local food products and UMKM sellers</li>
+                        </ul>
+                    </div>
+                </a>
 
-        <!-- Education Section -->  
-        <section class="section">  
-            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>  
-            <div class="education-container">  
-                <a href="https://cakrawala.ac.id/" class="education-card-link" target="_blank">  
-                    <div class="education-card">  
-                        <i class="fas fa-university"></i>  
-                        <div>  
-                            <h4>Cakrawala University</h4>  
-                            <p>bachelor of computer science</p>
-                            <p>2024 - 2028</p>
-                            <ul class="achievements-list">  
-                                <li><i class="fas fa-code"></i> Mastered programming algorithm fundamentals in <strong>Algorithm Design</strong></li>  
-                                <li><i class="fas fa-network-wired"></i> Configured VLANs and studied internet protocols in <strong>Computer Networking</strong></li>  
-                                <li><i class="fas fa-mobile-alt"></i> Designed wireframes and conducted UX research for <em>GoolHub</em> in <strong>Human-Computer Interaction</strong></li>  
-                                <li><i class="fab fa-html5"></i> Developed web programming foundations (HTML/CSS/PHP) in <strong>Web Client Development</strong></li> 
-                            </ul>    
-                        </div>  
-                    </div>  
-                </a>  
+                <a href="https://github.com/Its-Kal/Govokasi_V1" class="job-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="job-card">
+                        <div class="job-header">
+                            <h4><i class="fas fa-briefcase"></i> Govokasi</h4>
+                            <span class="job-date">Next.js</span>
+                        </div>
+                        <ul class="job-details">
+                            <li>Job marketplace prototype for job seekers and employers, with Supabase integration</li>
+                        </ul>
+                    </div>
+                </a>
+            </div>
+        </section>
 
-                <a href="https://smkn39jkt.sch.id/" class="education-card-link" target="_blank">  
-                    <div class="education-card">  
-                        <i class="fas fa-school"></i>  
-                        <div>  
-                            <h4>Vocational High School 39 Jakarta</h4>  
-                            <p>industrial electronics engineering</p>
-                            <p>2021 - 2024</p>  
-                            <ul class="achievements-list">  
-                                <li><i class="fas fa-microchip"></i> Understood electronics fundamentals and circuit design</li>  
-                                <li><i class="fas fa-project-diagram"></i> Designed PCB layouts from schematic to etching</li>  
-                                <li><i class="fas fa-microchip"></i> Programmed and operated microcontrollers</li>  
-                                <li><i class="fas fa-lightbulb"></i> Developed entrepreneurial skills</li> 
-                            </ul>                       
-                        </div>  
-                    </div>  
-                </a>  
-            </div>  
-        </section>  
+        <section class="section">
+            <h3 class="section-title"><i class="fas fa-graduation-cap"></i> Education</h3>
+            <div class="education-container">
+                <a href="https://cakrawala.ac.id/" class="education-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="education-card">
+                        <i class="fas fa-university"></i>
+                        <div>
+                            <h4>Cakrawala University</h4>
+                            <p>Bachelor of Computer Science</p>
+                            <p>Aug 2024 - Oct 2028 · Grade 3.9/4.0</p>
+                        </div>
+                    </div>
+                </a>
 
-<!-- Skills Section -->  
-<section class="section">  
-    <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>  
-    <div class="skills-grid">  
-        <!-- Soft Skills -->  
-        <div class="skill-category">  
-            <h4><i class="fas fa-comments"></i> Soft Skills</h4>  
-            <ul class="skills-list">  
-                <li class="skill-item" onclick="showSkillPopup('Problem Solving', 'Creative solutions for technical challenges using analytical thinking.')">  
-                    <i class="fas fa-lightbulb"></i> Problem Solving  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Collaboration', 'Effective teamwork in projects and mentoring.')">  
-                    <i class="fas fa-users"></i> Teamwork  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Communication', 'Clear articulation of technical concepts to diverse audiences.')">  
-                    <i class="fas fa-comment-dots"></i> Communication  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Adaptability', 'Quickly learning new technologies and adjusting to project requirements.')">  
-                    <i class="fas fa-random"></i> Adaptability  
-                </li>  
-            </ul>  
-        </div>  
+                <a href="https://smkn39jkt.sch.id/" class="education-card-link" target="_blank" rel="noopener noreferrer">
+                    <div class="education-card">
+                        <i class="fas fa-school"></i>
+                        <div>
+                            <h4>SMK Negeri 39 Jakarta</h4>
+                            <p>Industrial Electronics Engineering</p>
+                            <p>Jul 2021 - Jun 2024 · Grade 85.67/100</p>
+                            <ul class="achievements-list">
+                                <li><i class="fas fa-trophy"></i> Mobile Robotics: 1st place Central Jakarta (2022), 1st place DKI Jakarta (2023), national finalist (2023)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
 
-        <!-- Hard Skills -->  
-        <div class="skill-category">  
-            <h4><i class="fas fa-laptop-code"></i> Hard Skills</h4>  
-            <ul class="skills-list">  
-                <li class="skill-item" onclick="showSkillPopup('Web Development', 'Fullstack development with HTML/CSS/PHP.')">  
-                    <i class="fab fa-html5"></i> Web Development  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Robotics', 'Robot programming and algorithm design for competitions.')">  
-                    <i class="fas fa-robot"></i> Robotics  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Networking', 'VLAN configuration and internet protocol implementation.')">  
-                    <i class="fas fa-network-wired"></i> Networking  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Microcontrollers', 'Programming and operation of embedded systems.')">  
-                    <i class="fas fa-microchip"></i> Microcontrollers  
-                </li>  
-            </ul>  
-        </div>  
+        <section class="section">
+            <h3 class="section-title"><i class="fas fa-tools"></i> Skills</h3>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4><i class="fas fa-headset"></i> IT Support &amp; Systems</h4>
+                    <ul class="skills-list">
+                        <li class="skill-item" onclick="showSkillPopup('Technical Support', 'Hardware and software troubleshooting for end users and operational environments.')"><i class="fas fa-screwdriver-wrench"></i> Technical Support</li>
+                        <li class="skill-item" onclick="showSkillPopup('Troubleshooting', 'Diagnosing and resolving hardware, software, and application issues.')"><i class="fas fa-stethoscope"></i> Troubleshooting</li>
+                        <li class="skill-item" onclick="showSkillPopup('Linux and Windows', 'Working across Linux and Windows systems for support and administration tasks.')"><i class="fab fa-linux"></i> Linux / Windows</li>
+                        <li class="skill-item" onclick="showSkillPopup('System Administration', 'System administration fundamentals, preventive maintenance, and operational support.')"><i class="fas fa-server"></i> System Administration</li>
+                    </ul>
+                </div>
 
-        <!-- Digital Tools -->  
-        <div class="skill-category">  
-            <h4><i class="fas fa-laptop"></i> Digital Tools</h4>  
-            <ul class="skills-list">  
-                <li class="skill-item" onclick="showSkillPopup('Figma', 'Wireframing and UX research for application design.')">  
-                    <i class="fab fa-figma"></i> Figma  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('LabView', 'Visual programming for robotics and instrumentation systems.')">  
-                    <i class="fas fa-flask"></i> LabView  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('PCB Design', 'Electronic circuit design from schematic to physical PCB production.')">  
-                    <i class="fas fa-project-diagram"></i> PCB Design  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Google Workspace', 'Productivity tools including Docs, Sheets, and Slides for collaboration.')">  
-                    <i class="fab fa-google"></i> Google Workspace  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('VS Code', 'Primary code editor with extensions for web and embedded development.')">  
-                    <i class="fas fa-code"></i> VS Code  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('VHP Hotel', 'Property management system for hotel operations and reservations.')">  
-                    <i class="fas fa-hotel"></i> VHP Hotel  
-                </li>  
-            </ul>
-        </div>  
+                <div class="skill-category">
+                    <h4><i class="fas fa-laptop-code"></i> Web Development</h4>
+                    <ul class="skills-list">
+                        <li class="skill-item" onclick="showSkillPopup('Astro', 'Building fast frontend websites with Astro.')"><i class="fas fa-rocket"></i> Astro</li>
+                        <li class="skill-item" onclick="showSkillPopup('Next.js', 'Building React web applications with Next.js.')"><i class="fab fa-react"></i> Next.js</li>
+                        <li class="skill-item" onclick="showSkillPopup('React and TypeScript', 'Component-based interfaces with React and TypeScript.')"><i class="fab fa-js"></i> React / TypeScript</li>
+                        <li class="skill-item" onclick="showSkillPopup('Tailwind CSS and CMS', 'Responsive styling with Tailwind CSS and CMS-driven content integration.')"><i class="fas fa-palette"></i> Tailwind CSS / CMS</li>
+                    </ul>
+                </div>
 
-        <!-- Languages -->  
-        <div class="skill-category">  
-            <h4><i class="fas fa-language"></i> Languages</h4>  
-            <ul class="skills-list">  
-                <li class="skill-item" onclick="showSkillPopup('English', 'Basic working proficiency.')">  
-                    <i class="fas fa-globe"></i> English  
-                </li>  
-                <li class="skill-item" onclick="showSkillPopup('Indonesian', 'Native proficiency.')">  
-                    <i class="fas fa-landmark"></i> Indonesian  
-                </li>  
-            </ul>  
-        </div>  
-    </div>  
-</section>  
+                <div class="skill-category">
+                    <h4><i class="fas fa-diagram-project"></i> Automation &amp; Tools</h4>
+                    <ul class="skills-list">
+                        <li class="skill-item" onclick="showSkillPopup('n8n', 'Designing workflow automation pipelines with n8n.')"><i class="fas fa-share-nodes"></i> n8n</li>
+                        <li class="skill-item" onclick="showSkillPopup('REST APIs and JSON', 'Connecting services and AI models through REST APIs and JSON data flows.')"><i class="fas fa-plug"></i> REST APIs / JSON</li>
+                        <li class="skill-item" onclick="showSkillPopup('Git and GitHub', 'Version control and collaboration with Git and GitHub.')"><i class="fab fa-github"></i> Git / GitHub</li>
+                        <li class="skill-item" onclick="showSkillPopup('Docker', 'Container-based development and deployment workflows.')"><i class="fab fa-docker"></i> Docker</li>
+                    </ul>
+                </div>
 
-<!-- Skill Popup (Hidden by Default) -->  
-<div id="skill-popup" class="popup">  
-    <div class="popup-content">  
-        <span class="close-btn" onclick="closePopup()">&times;</span>  
-        <h3 id="popup-title">Skill Title</h3>  
-        <p id="popup-description">Skill description goes here.</p>  
-    </div>  
-</div>
-        <!-- Contact Section -->  
-        <section class="section contact-section">  
-            <h3 class="section-title"><i class="fas fa-envelope"></i> Get In Touch</h3>  
-            <div class="social-container">  
-                <a href="https://www.linkedin.com/in/alyasa-pradipta-haikal" class="social-link" target="_blank">  
-                    <i class="fab fa-linkedin"></i> LinkedIn  
-                </a>  
-                <a href="https://wa.me/qr/AMPRMXLKYHNDI1" class="social-link" target="_blank">  
-                    <i class="fab fa-whatsapp"></i> WhatsApp  
-                </a>  
-                <a href="https://www.instagram.com/hai_kal.s?igsh=MTR0ZjkxZWk0azZ2aA==" class="social-link" target="_blank">  
-                    <i class="fab fa-instagram"></i> Instagram  
-                </a>  
-                <a href="mailto:alyasahaikal78@gmail.com" class="social-link">  
-                    <i class="fas fa-envelope"></i> Email  
-                </a>  
-            </div>  
-        </section>  
-    </main>  
+                <div class="skill-category">
+                    <h4><i class="fas fa-robot"></i> Robotics &amp; Electronics</h4>
+                    <ul class="skills-list">
+                        <li class="skill-item" onclick="showSkillPopup('Mobile Robotics', 'Competitive mobile robotics experience, mentoring, and judging.')"><i class="fas fa-robot"></i> Mobile Robotics</li>
+                        <li class="skill-item" onclick="showSkillPopup('Microcontrollers', 'Programming and operating microcontroller-based systems.')"><i class="fas fa-microchip"></i> Microcontrollers</li>
+                        <li class="skill-item" onclick="showSkillPopup('LabVIEW', 'LabVIEW Basic certification from HaliaTech.')"><i class="fas fa-flask"></i> LabVIEW</li>
+                        <li class="skill-item" onclick="showSkillPopup('PCB Design', 'Electronic circuit and PCB design from schematic to production.')"><i class="fas fa-project-diagram"></i> PCB Design</li>
+                    </ul>
+                </div>
 
-    <footer class="main-footer">  
-        <p>&copy; 2025 Alyasa Pradipta Haikal. All rights reserved.</p>  
-    </footer>  
-</body>  
+                <div class="skill-category">
+                    <h4><i class="fas fa-language"></i> Languages</h4>
+                    <ul class="skills-list">
+                        <li class="skill-item" onclick="showSkillPopup('Indonesian', 'Native proficiency.')"><i class="fas fa-landmark"></i> Indonesian</li>
+                        <li class="skill-item" onclick="showSkillPopup('English', 'Working proficiency for technical reading and communication.')"><i class="fas fa-globe"></i> English</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div id="skill-popup" class="popup">
+            <div class="popup-content">
+                <span class="close-btn" onclick="closePopup()">&times;</span>
+                <h3 id="popup-title">Skill Title</h3>
+                <p id="popup-description">Skill description goes here.</p>
+            </div>
+        </div>
+
+        <section class="section contact-section">
+            <h3 class="section-title"><i class="fas fa-envelope"></i> Get In Touch</h3>
+            <div class="social-container">
+                <a href="https://www.linkedin.com/in/alyasa-pradipta-haikal/" class="social-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+                <a href="https://github.com/Its-Kal" class="social-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+                <a href="mailto:alyasahaikal78@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+                <a href="https://wa.me/qr/AMPRMXLKYHNDI1" class="social-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+                <a href="https://www.instagram.com/hai_kal.s?igsh=MTR0ZjkxZWk0azZ2aA==" class="social-link" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 Alyasa Pradipta Haikal. All rights reserved.</p>
+    </footer>
+
+    <script>
+        function showSkillPopup(title, description) {
+            const popup = document.getElementById('skill-popup');
+            document.getElementById('popup-title').textContent = title;
+            document.getElementById('popup-description').textContent = description;
+            popup.style.display = 'flex';
+        }
+
+        function closePopup() {
+            document.getElementById('skill-popup').style.display = 'none';
+        }
+
+        document.addEventListener('click', (event) => {
+            const popup = document.getElementById('skill-popup');
+            if (event.target === popup) {
+                closePopup();
+            }
+        });
+    </script>
+</body>
 </html>
